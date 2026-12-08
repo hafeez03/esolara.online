@@ -352,3 +352,217 @@ textarea {
 }
 
 .footer .footer-newsletter p:last-child { margin-bottom: 0; }
+
+
+/* ==========================================================
+   ESOLTECH Skills Portal theme
+   Shared visual layer inspired by skills.moe.gov.pk.
+   Presentation only: page content and structure are unchanged.
+   ========================================================== */
+:root {
+  --background-color: #f4f7fb;
+  --surface-color: #ffffff;
+  --default-color: #26364a;
+  --heading-color: #102b4e;
+  --accent-color: #0876c9;
+  --nav-color: #173b62;
+  --nav-hover-color: #0876c9;
+  --nav-dropdown-color: #173b62;
+  --contrast-color: #ffffff;
+  --muted-color: #62758b;
+  --portal-navy: #102b4e;
+  --portal-blue: #0876c9;
+  --portal-blue-dark: #075a9a;
+  --portal-sky: #e9f3fc;
+  --portal-line: #dce5ef;
+  --portal-gold: #f3b640;
+}
+body {
+  background: var(--background-color);
+  color: var(--default-color);
+  font-family: "Inter", "Roboto", sans-serif;
+  line-height: 1.65;
+}
+h1,h2,h3,h4,h5,h6 {
+  color: var(--portal-navy);
+  font-family: "Inter", "Roboto", sans-serif;
+  font-weight: 750;
+  letter-spacing: -0.025em;
+}
+a { transition: color .2s ease, background-color .2s ease, border-color .2s ease; }
+a:hover { color: var(--portal-blue); }
+.header {
+  background: rgba(255,255,255,.97);
+  border-bottom: 1px solid var(--portal-line);
+  box-shadow: 0 3px 16px rgba(16,43,78,.07);
+  backdrop-filter: blur(12px);
+}
+.header .logo h1,
+.header .logo .sitename,
+.header .logo span {
+  color: var(--portal-navy);
+}
+.navmenu a,
+.navmenu a:focus {
+  color: #294766;
+  font-weight: 650;
+}
+.navmenu a:hover,
+.navmenu .active,
+.navmenu .active:focus {
+  color: var(--portal-blue);
+}
+.navmenu .dropdown ul {
+  background: #fff;
+  border: 1px solid var(--portal-line);
+  box-shadow: 0 12px 28px rgba(16,43,78,.12);
+}
+.navmenu .dropdown ul a { color: var(--portal-navy); }
+.navmenu .dropdown ul a:hover { color: var(--portal-blue); background: var(--portal-sky); }
+.mobile-nav-toggle { color: var(--portal-navy); }
+.btn,
+.btn-getstarted,
+.cta-btn,
+button[type="submit"],
+input[type="submit"] {
+  background: var(--portal-blue);
+  border-color: var(--portal-blue);
+  color: #fff;
+  border-radius: 6px;
+  font-weight: 700;
+}
+.btn:hover,
+.btn-getstarted:hover,
+.cta-btn:hover,
+button[type="submit"]:hover,
+input[type="submit"]:hover {
+  background: var(--portal-blue-dark);
+  border-color: var(--portal-blue-dark);
+  color: #fff;
+}
+.btn-outline,
+.btn-outline-primary {
+  color: var(--portal-blue);
+  border-color: var(--portal-blue);
+}
+.btn-outline:hover,
+.btn-outline-primary:hover {
+  background: var(--portal-blue);
+  color: #fff;
+}
+section,
+.section {
+  background-color: transparent;
+}
+.section-title h2,
+.section-title h3 {
+  color: var(--portal-navy);
+}
+.section-title p,
+p {
+  color: inherit;
+}
+.section-title p {
+  color: #61758a;
+}
+.hero,
+#hero,
+.page-title {
+  background-color: var(--portal-sky);
+}
+.hero h1,
+#hero h1,
+.page-title h1 {
+  color: var(--portal-navy);
+}
+.hero p,
+#hero p,
+.page-title p {
+  color: #526b83;
+}
+.hero .btn-get-started,
+#hero .btn-get-started {
+  background: var(--portal-blue);
+  color: #fff;
+}
+.card,
+.service-item,
+.about .content,
+.contact .info-item,
+.contact .php-email-form,
+.contact .email-form,
+.portfolio-item,
+.team-member,
+.pricing-item,
+.faq-item {
+  background: #fff;
+  border-color: var(--portal-line);
+  box-shadow: 0 5px 22px rgba(16,43,78,.055);
+}
+.service-item .icon,
+.features .icon,
+.about .icon-box i {
+  color: var(--portal-blue);
+}
+.service-item:hover,
+.portfolio-item:hover {
+  border-color: #a9cce9;
+  box-shadow: 0 12px 30px rgba(16,43,78,.10);
+}
+ul li::marker { color: var(--portal-blue); }
+.breadcrumbs {
+  background: #eaf2fa;
+}
+.breadcrumbs a { color: var(--portal-blue); }
+.breadcrumbs h2 { color: var(--portal-navy); }
+.form-control,
+input:not([type="checkbox"]):not([type="radio"]),
+textarea,
+select {
+  border-color: #cbd8e5;
+  border-radius: 6px;
+}
+.form-control:focus,
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--portal-blue);
+  box-shadow: 0 0 0 .2rem rgba(8,118,201,.12);
+}
+.footer {
+  background: var(--portal-navy);
+  color: #e8f0f8;
+}
+.footer h4,
+.footer .footer-top h3 {
+  color: #fff;
+}
+.footer a,
+.footer p,
+.footer li,
+.footer .footer-about p {
+  color: #c7d6e5;
+}
+.footer a:hover { color: var(--portal-gold); }
+.footer .social-links a {
+  border-color: rgba(255,255,255,.35);
+  color: #fff;
+}
+.footer .social-links a:hover {
+  background: var(--portal-blue);
+  border-color: var(--portal-blue);
+}
+.footer .copyright,
+.footer .credits {
+  border-color: rgba(255,255,255,.16);
+  color: #b8c9da;
+}
+.back-to-top {
+  background: var(--portal-blue);
+  color: #fff;
+}
+.back-to-top:hover { background: var(--portal-blue-dark); color:#fff; }
+@media (max-width: 1199px) {
+  .navmenu ul { background: #fff; }
+  .navmenu a, .navmenu a:focus { color: var(--portal-navy); }
+}
