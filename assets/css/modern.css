@@ -566,3 +566,31 @@ select:focus {
   .navmenu ul { background: #fff; }
   .navmenu a, .navmenu a:focus { color: var(--portal-navy); }
 }
+
+
+/* ESOLARA skills-portal inspired redesign */
+:root{--portal-navy:#102b4e;--portal-blue:#0876c9;--portal-blue-dark:#075a9a;--portal-sky:#eaf3fb;--portal-line:#dce6f0;--portal-gold:#f3b640}
+.header .logo img{height:52px;width:auto;max-width:230px;object-fit:contain}.header .logo h1{display:none}.header{min-height:82px}
+.hero.esolara-hero{padding:76px 0 64px;background:linear-gradient(115deg,#f3f8fd 0%,#e7f2fc 55%,#f8fbff 100%);position:relative;overflow:hidden}
+.esolara-hero:before{content:"";position:absolute;width:460px;height:460px;border-radius:50%;right:-150px;top:-230px;background:rgba(8,118,201,.08)}
+.esolara-hero .container{position:relative;z-index:1;max-width:1200px}
+.esolara-hero .eyebrow{display:inline-flex;align-items:center;gap:9px;padding:8px 13px;border:1px solid #cfe1f1;border-radius:999px;background:#fff;color:#075a9a;font-size:13px;font-weight:750;letter-spacing:.04em}
+.esolara-hero .eyebrow:before{content:"";width:8px;height:8px;border-radius:50%;background:#19a36b}
+.esolara-hero h1{font-size:clamp(38px,5vw,62px);line-height:1.08;letter-spacing:-.045em;text-align:left;margin:22px 0 20px;max-width:680px;color:#102b4e}
+.esolara-hero h1 span{color:#0876c9!important}.esolara-hero .hero-copy{font-size:18px;line-height:1.75;color:#526b83;max-width:620px;margin-bottom:28px}
+.esolara-hero .hero-actions{display:flex;flex-wrap:wrap;gap:12px}.esolara-hero .hero-actions a{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border-radius:7px;font-weight:750;text-decoration:none}
+.esolara-hero .hero-primary{background:#0876c9;color:#fff;box-shadow:0 10px 24px rgba(8,118,201,.2)}.esolara-hero .hero-secondary{background:#fff;color:#102b4e;border:1px solid #cbdceb}
+.esolara-hero .hero-visual{position:relative;max-width:500px;margin:0 auto}.esolara-hero .hero-visual img{width:100%;max-height:360px;object-fit:contain;filter:drop-shadow(0 22px 35px rgba(16,43,78,.13))}
+.esolara-hero .hero-proof{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}.esolara-hero .proof-item{background:#fff;border:1px solid #dce6f0;border-radius:10px;padding:12px 16px;color:#294766;font-size:13px;font-weight:700}.esolara-hero .proof-item strong{display:block;color:#102b4e;font-size:17px}
+@media(max-width:767px){.hero.esolara-hero{padding:48px 0}.esolara-hero h1{text-align:left}.esolara-hero .hero-visual{margin-top:32px}.header .logo img{height:43px}}
+.menu #menu-starters .row,.menu #services .row{row-gap:26px}
+.menu #menu-starters .menu-item,.menu #services .menu-item{height:100%;padding:0 12px}
+.menu #menu-starters .menu-item .text-center,.menu #services .menu-item .text-center{height:100%;display:flex;flex-direction:column;align-items:stretch;text-align:left!important;background:#fff;border:1px solid #dce6f0;border-radius:12px;overflow:hidden;box-shadow:0 6px 22px rgba(16,43,78,.06);padding:0 0 22px;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.menu #menu-starters .menu-item .text-center:hover,.menu #services .menu-item .text-center:hover{transform:translateY(-4px);border-color:#a9cce9;box-shadow:0 16px 34px rgba(16,43,78,.12)}
+.menu #menu-starters .menu-item img,.menu #services .menu-item img{width:100%;height:190px;object-fit:cover;border-radius:0!important;margin:0 0 18px}
+.menu #menu-starters .menu-item h4,.menu #services .menu-item h4{padding:0 22px;margin:0 0 10px;text-align:left;font-size:20px;font-weight:800;color:#102b4e}
+.menu #menu-starters .menu-item .ingredients,.menu #services .menu-item .ingredients{padding:0 22px;margin:0 0 8px!important;text-align:left;color:#5b7086!important;font-size:14px;line-height:1.65}
+.menu #menu-starters .menu-item .text-center>a:first-child,.menu #services .menu-item .text-center>a:first-child{display:block;overflow:hidden}
+.menu #menu-starters .menu-item .text-center>a:first-child:after{content:"Explore service →";display:inline-block;margin:14px 22px 0;color:#0876c9;font-weight:750;font-size:14px}
+.menu .section-title p{color:#102b4e;font-weight:800}.menu .section-title .description-title{color:#0876c9}
+.page-title{padding:42px 0;background:#eaf3fb}.page-title h1{font-size:38px;font-weight:800}
