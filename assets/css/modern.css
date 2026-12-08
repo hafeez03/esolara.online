@@ -594,3 +594,17 @@ select:focus {
 .menu #menu-starters .menu-item .text-center>a:first-child:after{content:"Explore service →";display:inline-block;margin:14px 22px 0;color:#0876c9;font-weight:750;font-size:14px}
 .menu .section-title p{color:#102b4e;font-weight:800}.menu .section-title .description-title{color:#0876c9}
 .page-title{padding:42px 0;background:#eaf3fb}.page-title h1{font-size:38px;font-weight:800}
+
+
+/* Homepage service-card CTA: image-inspired cyan gradient, anchored at card bottom */
+.menu #menu-starters .menu-item .text-center,.menu #services .menu-item .text-center{display:flex;flex-direction:column;height:100%}
+.menu #menu-starters .menu-item .service-card-cta,.menu #services .menu-item .service-card-cta{
+ display:flex;align-items:center;justify-content:center;gap:7px;
+ width:calc(100% - 24px);min-height:43px;margin:auto 12px 0;padding:11px 16px;
+ border-radius:11px;background:linear-gradient(100deg,#18c2e5 0%,#2f9ff0 100%);
+ color:#073653!important;text-decoration:none!important;font-size:14px;font-weight:750;
+ box-shadow:0 5px 14px rgba(25,168,222,.16);transition:filter .2s ease,transform .2s ease;
+}
+.menu #menu-starters .menu-item .service-card-cta:hover,.menu #services .menu-item .service-card-cta:hover{filter:brightness(1.05);transform:translateY(-1px)}
+.menu #menu-starters .menu-item .text-center>a:first-child:after,.menu #services .menu-item .text-center>a:first-child:after{content:none}
+.menu .section-title .service-kicker{display:block;color:#0876c9;font-size:13px;font-weight:800;letter-spacing:.1em;margin-bottom:8px}
